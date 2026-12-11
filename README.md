@@ -1,3 +1,7 @@
+> **이 레포는 [nrx](https://github.com/pjuny0301/nrx)로 옮겨졌고, 더 이상 갱신하지 않습니다 (보관됨).**  
+> 지금 위치: `libs/timer` — nrx::timer::stopwatch, 그리고 새 once/every 타이머  
+> 이 레포의 커밋 기록도 nrx에 그대로 들어 있습니다(`git log -- libs/timer`). nrx는 비공개 레포입니다.
+
 # simple_timer  
 ## 기능  
 간단한 타이머입니다.  
